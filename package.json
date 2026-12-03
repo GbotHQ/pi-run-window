@@ -1,0 +1,26 @@
+{
+	"name": "pi-run-window",
+	"version": "0.1.0",
+	"description": "Pi extension that keeps a session working until a wall-clock deadline with the /run command.",
+	"keywords": ["pi-package"],
+	"license": "MIT",
+	"type": "module",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/GbotHQ/pi-run-window.git"
+	},
+	"pi": {
+		"extensions": ["./run-window.ts"]
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-coding-agent": "^1.8.0",
+		"@types/node": "^26.6.11",
+		"typescript": "^7.0.2"
+	},
+	"scripts": {
+		"typecheck": "tsc --noEmit"
+	}
+}
